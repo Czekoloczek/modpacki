@@ -1,0 +1,13 @@
+name = "Christmas GUI"
+filename = "FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6HjegJsz/versions/zrckhDZL/FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip"
+hash-format = "sha512"
+hash = "fb9cd6de5e2bb12f87b041e5c07d2b565f44b2f37630615ecda21eab44ea92b4589913a91450d7424cd06d3a359fd7890857fb31e5a2bb2b3c629d85f70cdb01"
+
+[update]
+[update.modrinth]
+mod-id = "6HjegJsz"
+version = "zrckhDZL"

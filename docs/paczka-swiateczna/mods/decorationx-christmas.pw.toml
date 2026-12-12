@@ -1,0 +1,13 @@
+name = "DecorationX: Christmas"
+filename = "decorationx_christmas-1.2.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7COzXwtc/versions/tQqbG4CW/decorationx_christmas-1.2.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "8ae36ee12d7747e658fb169d19a899c423bd7355d8435b39996f786b76f3d8638a83bd572ae42a9c00f49c064d64495b4e4ba3cf4e51ca95572e5b49f8218535"
+
+[update]
+[update.modrinth]
+mod-id = "7COzXwtc"
+version = "tQqbG4CW"

@@ -1,0 +1,16 @@
+{
+  "spawnStalker": true,
+  "spawnJumpscare": true,
+  "spawnSleeping": true,
+  "spawnBored": true,
+  "weightStalker": 30,
+  "weightJumpscare": 70,
+  "weightBored": 10,
+  "minSpawnRate": 18000,
+  "maxRandomAdded": 12000,
+  "sleepingCheckInterval": 1200,
+  "sleepingSpawnChance": 0.1,
+  "screamDamageLvl1": 8,
+  "screamDamageLvl2": 13,
+  "screamDamageLvl3": 18
+}

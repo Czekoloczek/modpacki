@@ -1,0 +1,13 @@
+name = "Penguin Mod flash"
+filename = "penguin-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rR5uOZUt/versions/fJIyPsco/penguin-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "19f44edf4c0316ab8ed84c90f814657bec608b01d512c72151064f7db028d395bda83770b4def71dda72ba5c56cfa343e96b1c483c09524cf9ae955ebd4ad316"
+
+[update]
+[update.modrinth]
+mod-id = "rR5uOZUt"
+version = "fJIyPsco"

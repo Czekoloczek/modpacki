@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "vanilla",
+    "mod_resources",
+    "moonlight:merged_pack",
+    "loconautics_color_variants_assets",
+    "fabric",
+    "file/FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip",
+    "mod/atmospherics:resourcepacks/atmospherics_pack",
+    "mod/punchy:resourcepacks/punchy",
+    "file/Fluid & Foolish 1.0.1.zip"
+  ],
+  "pack_overrides": {
+    "file/FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip": {
+      "required": false
+    },
+    "file/Fluid & Foolish 1.0.1.zip": {
+      "required": true
+    }
+  }
+}

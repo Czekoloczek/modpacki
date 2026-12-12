@@ -1,0 +1,13 @@
+name = "Milk All The Mobs"
+filename = "milkallthemobs-1.21.1-3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qRidloO4/versions/BKMYRZVy/milkallthemobs-1.21.1-3.6.jar"
+hash-format = "sha512"
+hash = "fe4712024d9a028294c658a504869ded406a7432edc651bf8944cba9b871607fc36a73490f60d05dcb11c227aacf60c0a86dc7207d2836150d63dd7f9f43ff42"
+
+[update]
+[update.modrinth]
+mod-id = "qRidloO4"
+version = "BKMYRZVy"

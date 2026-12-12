@@ -1,0 +1,13 @@
+name = "Eternal Christmas"
+filename = "EternalChristmas-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fwJZYHxX/versions/RHvhkRW8/EternalChristmas-1.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "9d84df04af896fe23de61af75949a424fa24d04698442726deb68939dbf6406abe5b8172bc66fed0a6f2f296ba8baac689ef95bcbe1004fc7684f2d34ab62a9d"
+
+[update]
+[update.modrinth]
+mod-id = "fwJZYHxX"
+version = "RHvhkRW8"

@@ -1,0 +1,8 @@
+# robocze, nie do repo
+/pack.poprzedni/
+/pack.nowy/
+/pack.nowy.oczekiwane.json
+/pack.oczekiwane.json
+/test.*/
+__pycache__/
+/wydanie/

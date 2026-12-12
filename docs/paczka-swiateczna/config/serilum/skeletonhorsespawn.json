@@ -1,0 +1,31 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Skeleton Horse Spawn -> Config",
+	"Enable Skeleton Horse Spawn": {
+		"//": "Whether Skeleton Horse Spawn is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"chanceSurfaceSkeletonHasHorse": {
+		"//": "The chance a skeleton that has spawned on the surface is riding a horse. min: 0, max: 1",
+		"value": 0.05
+	},
+	"shouldBurnSkeletonHorsesInDaylight": {
+		"//": "If enabled, burns skeleton horses when daylight shines upon them.",
+		"value": true
+	},
+	"onlySpawnSkeletonHorsesOnSurface": {
+		"//": "If enabled, a skeleton horse with rider will only spawn on the surface.",
+		"value": true
+	},
+	"skeletonHorsesCanDespawn": {
+		"//": "If enabled, skeleton horses spawned by the mod despawn like other monsters when no player is near. A horse with a saddle, an owner, a name tag or a lead stays.",
+		"value": true
+	},
+	"dimensionsToSpawnIn": {
+		"//": "Dimensions in which skeletons can spawn riding a skeleton horse, separated by a comma. Leave empty for every dimension. For example: 'minecraft:overworld'.",
+		"value": ""
+	},
+	"biomesToSpawnIn": {
+		"//": "Biomes in which skeletons can spawn riding a skeleton horse, separated by a comma. Biome tags work too, starting with a '#'. Leave empty for every biome. For example: 'minecraft:plains,#minecraft:is_savanna'.",
+		"value": ""
+	}
+}

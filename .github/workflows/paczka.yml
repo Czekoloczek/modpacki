@@ -1,0 +1,92 @@
+# Nowa wersja paczki bez instalowania czegokolwiek: wydanie (Releases → Draft a new release)
+# z plikiem .mrpack od autorów. Workflow buduje paczkę, publikuje ją na stronie i dołącza do
+# wydania kopię „bez ustawien”. Instrukcja: NOWA-WERSJA.md.
+# Ponowne zbudowanie, np. po zmianie pomijane.txt: Actions → Zbuduj paczkę → Run workflow.
+name: Zbuduj paczkę
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      wydanie:
+        description: "Tag wydania (puste = najnowsze)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: paczka
+  cancel-in-progress: false
+
+jobs:
+  zbuduj:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG_WEJ: ${{ github.event.release.tag_name || inputs.wydanie }}
+      KTO: ${{ github.actor }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.24"
+          cache: false
+
+      - name: packwiz (ta sama wersja co lokalnie)
+        run: |
+          go install github.com/packwiz/packwiz@170b22d785959dda5876b54b7f16e1b807a57fb6
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Zbuduj z wydania
+        run: |
+          TAG="$TAG_WEJ"
+          [ -n "$TAG" ] || TAG="$(gh release view --json tagName -q .tagName)"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          ./zbuduj-z-wydania.sh "$TAG"
+
+      - name: Opublikuj
+        run: |
+          PACK=docs/paczka-swiateczna
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -I sprawdz.py indeks "$PACK" >/dev/null
+          git add --force docs
+          python3 -I sprawdz.py git "$PACK"
+          if git diff --cached --quiet; then
+            echo "strona ma już tę wersję – nic do opublikowania"
+          else
+            WERSJA="$(python3 -I -c 'import sys, tomllib; print(tomllib.load(open(sys.argv[1], "rb"))["version"])' "$PACK/pack.toml")"
+            git commit -q -m "Paczka Swiateczna $WERSJA (wydanie $TAG, uruchomił $KTO)"
+            git push -q origin HEAD:main
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null \
+              || echo "::warning::nie udało się zlecić budowy strony – GitHub zrobi ją sam po pushu"
+          fi
+          python3 -I sprawdz.py online "$PACK" "$(head -n1 adres.txt)" --czekaj 600
+
+      - name: Dołącz mrpack bez ustawień do wydania
+        run: |
+          shopt -s nullglob
+          CZYSTE=(wydanie/*"(bez ustawien).mrpack")
+          [ "${#CZYSTE[@]}" -eq 1 ] || { echo "brak kopii bez ustawień"; exit 1; }
+          # GitHub i tak zamienia spacje i nawiasy w nazwie pliku, więc nazwa jest ustalona tutaj
+          NAZWA="Paczka-Swiateczna-$(printf %s "$TAG" | tr -c 'A-Za-z0-9._-' '-')-bez-ustawien.mrpack"
+          mkdir -p wydanie/do-wydania
+          cp "${CZYSTE[0]}" "wydanie/do-wydania/$NAZWA"
+          gh release upload "$TAG" "wydanie/do-wydania/$NAZWA" --clobber
+
+      - name: Usuń z wydania oryginał autorów (są w nim ich prywatne pliki)
+        run: |
+          gh release view "$TAG" --json assets -q '.assets[].name' | while IFS= read -r n; do
+            case "${n,,}" in
+              *bez*ustawien*) ;;
+              *.mrpack) echo "usuwam $n"; gh release delete-asset "$TAG" "$n" --yes ;;
+            esac
+          done

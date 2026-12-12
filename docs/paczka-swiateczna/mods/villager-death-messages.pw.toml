@@ -1,0 +1,13 @@
+name = "Villager Death Messages"
+filename = "villagerdeathmessages-1.21.1-4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9uICvZTr/versions/veU8W40Z/villagerdeathmessages-1.21.1-4.0.jar"
+hash-format = "sha512"
+hash = "eb530904cb8d9134f85e74c2b40a92814c47de1baa90f7d94fe295a8d0891f24cdc0a162d1af7ad29e656ce3237e5ddd4417f350aab4c83677fa9204c7c4e563"
+
+[update]
+[update.modrinth]
+mod-id = "9uICvZTr"
+version = "veU8W40Z"

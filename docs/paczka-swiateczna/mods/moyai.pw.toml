@@ -1,0 +1,13 @@
+name = "Moyai"
+filename = "moyai-1.21-2.1.8-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z7WhFkyW/versions/cUm81Vji/moyai-1.21-2.1.8-neoforge.jar"
+hash-format = "sha512"
+hash = "058693837dbdf4d368ae90ea54195a568565983a788cd3fe57e44bc27ff06ba40c74696e8eea734c45233739b8eae0633224ce08b97b5b278f2022eb8df4ace4"
+
+[update]
+[update.modrinth]
+mod-id = "z7WhFkyW"
+version = "cUm81Vji"

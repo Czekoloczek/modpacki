@@ -1,0 +1,5 @@
+# serwowane, ale nie kopiowane do graczy
+/unsup.toml
+/unsup.sig
+/.nojekyll
+/CNAME

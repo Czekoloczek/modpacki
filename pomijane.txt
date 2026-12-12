@@ -1,0 +1,32 @@
+# Pliki z mrpacka kolegów, których nie dajemy graczom: osobiste ustawienia i dane autorów
+# paczki, nie ustawienia paczki. zbuduj.sh usuwa je z kopii mrpacka „(bez ustawien)”, więc nie
+# ma ich ani w tej kopii, ani na stronie. Mod tworzy taki plik od nowa z domyślnymi wartościami.
+#
+# Jeden wzorzec na wiersz, ścieżka w instancji (w mrpacku pod overrides/ lub client-overrides/).
+# `*` nie przechodzi przez `/`, `**` przechodzi. `#` zaczyna komentarz.
+# Wzorzec, który niczego nie pominął, zbuduj.sh wypisuje jako ostrzeżenie.
+
+# Simple Voice Chat: mikrofon, push-to-talk, wzmocnienie, głośności graczy, nicki
+config/voicechat/voicechat-client.properties
+config/voicechat/player-volumes.properties
+config/voicechat/category-volumes.properties
+config/voicechat/username-cache.json
+
+# PatPat: licznik głaskań
+config/patpat/patpat/patpat-client-stats.json5
+
+# FTB: ustawienia minimapy i ostatnio użyte kolory
+config/ftbchunks-client.snbt
+config/ftblibrary-client.snbt
+
+# JEI: historia i zakładki z ich światów
+config/jei/world/**
+
+# spark: dziennik z nickiem i UUID gracza
+config/spark/activity.json
+
+# Sodium: odcisk instalacji
+config/sodium-fingerprint.json
+
+# Screenshot Viewer: folder zrzutów z komputera autora (ścieżka z nazwą konta Windows), też w kopiach .bak
+config/screenshot_viewer-client*

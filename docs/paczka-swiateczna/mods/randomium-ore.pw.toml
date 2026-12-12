@@ -1,0 +1,13 @@
+name = "Randomium Ore"
+filename = "randomium-1.21-1.33.4-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lz9WMhfG/versions/z6usHAXP/randomium-1.21-1.33.4-neoforge.jar"
+hash-format = "sha512"
+hash = "782052e167975a729636c58b21643cc9ce366c03d660678f88e7fb19747f24118959aee5ba7c22c5062d57405e16a98844a5918515abb300a80ecade5b4153e0"
+
+[update]
+[update.modrinth]
+mod-id = "lz9WMhfG"
+version = "z6usHAXP"

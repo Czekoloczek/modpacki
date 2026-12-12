@@ -1,0 +1,13 @@
+name = "Froggy"
+filename = "Froggy-neoforge-1.2.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3cl3cgqn/versions/K2mR4vTA/Froggy-neoforge-1.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "7daae9920be3c3371f43a9e3e1db6070dd406e09b3c9f5a328d1c3fd06dd055dfd014e8447c10dae5f4210526ec14380d9b78f72a9086634043af8072f4895fe"
+
+[update]
+[update.modrinth]
+mod-id = "3cl3cgqn"
+version = "K2mR4vTA"

@@ -1,0 +1,13 @@
+name = "Dimension Access Manager"
+filename = "DimensionAccessManager-1.21.1-4.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8KrgVqz6/versions/YeAOYlz9/DimensionAccessManager-1.21.1-4.0.2.jar"
+hash-format = "sha512"
+hash = "3a0f98a1ff4f97b2c3dd384e82d9a33153ac7946e7fbcd194478324dcd3a2f15dc6bcc3862c4156b57a5b91bc6e605d545be8d9952496c9fd6b6d8f5a170f11b"
+
+[update]
+[update.modrinth]
+mod-id = "8KrgVqz6"
+version = "YeAOYlz9"

@@ -1,0 +1,13 @@
+name = "Gingerbread houses"
+filename = "christmas_ginger_house-neoforge-1.21.1-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ddgd2w2n/versions/PH2NYrby/christmas_ginger_house-neoforge-1.21.1-2.0.3.jar"
+hash-format = "sha512"
+hash = "4a456e9bb3f993cfe385cdc61dda1b0497031dba2d5d08b115fdbaf386f8a0f849be3872a2b4373e6968687752d1df6e29e3970c667f9a125bd3737010919741"
+
+[update]
+[update.modrinth]
+mod-id = "Ddgd2w2n"
+version = "PH2NYrby"

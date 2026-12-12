@@ -1,0 +1,3 @@
+# pliki paczki muszą trafić na stronę bajt w bajt (hashe w index.toml),
+# więc bez konwersji końców linii (globalne core.autocrlf=input zamieniałoby CRLF na LF)
+* -text

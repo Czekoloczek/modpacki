@@ -1,0 +1,13 @@
+name = "Create: Santa logistics"
+filename = "santa_logistics-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SU7gjWxF/versions/wjWyWZRJ/santa_logistics-1.1.2.jar"
+hash-format = "sha512"
+hash = "b849e4eece024642cf7f90c2fc7ed193d7733703d285275409308ff0eaa10818085f2a03461f7370bed527c8bba920bffd4be2a4ec75ea1a2f479eee0eace0ba"
+
+[update]
+[update.modrinth]
+mod-id = "SU7gjWxF"
+version = "wjWyWZRJ"
