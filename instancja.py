@@ -49,6 +49,9 @@ INNE = """Paczka „{name}” z automatycznymi aktualizacjami – launcher inny 
 3. W ustawieniach instancji, w argumentach Javy (JVM), dopisz:
        -javaagent:unsup.jar
    Jeśli launcher nie znajdzie pliku, podaj pełną ścieżkę do unsup.jar.
+   Modrinth App nie pozwala na -javaagent w argumentach Javy. Tam zamiast
+   tego w polu „Zmienne środowiskowe” (Java i pamięć) wpisz:
+       JDK_JAVA_OPTIONS=-javaagent:unsup.jar
 4. Uruchom grę. Przed startem pojawi się okienko unsup, które pobierze
    i potem przy każdym uruchomieniu będzie aktualizować paczkę.
 
