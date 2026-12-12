@@ -30,9 +30,13 @@ if git -C "$DIR" rev-parse -q --verify '@{u}' >/dev/null 2>&1; then
 fi
 UNSUP="$(python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$DIR/unsup/diy.y2k.unsup.json")"
 
+# Ikona instancji w launcherach (ikona.png): trafia do mrpacka „(bez ustawien)” i do zipa dla Prisma.
+IKONA=()
+[ -f "$DIR/ikona.png" ] && IKONA=(--ikona "$DIR/ikona.png")
+
 NOWY="$DIR/pack.nowy"
 rm -rf "$NOWY" "$NOWY.oczekiwane.json"
-python3 -I "$DIR/oczysc-mrpack.py" "$MRPACK" "$CZYSTY" --lista "$DIR/pomijane.txt"
+python3 -I "$DIR/oczysc-mrpack.py" "$MRPACK" "$CZYSTY" --lista "$DIR/pomijane.txt" "${IKONA[@]}"
 python3 -I "$DIR/mrpack2packwiz.py" "$CZYSTY" "$NOWY" --unsup "$UNSUP" --dodatki "$DIR/dodatki"
 (cd "$NOWY" && packwiz refresh >/dev/null)
 python3 -I "$DIR/sprawdz.py" indeks "$NOWY"
@@ -47,6 +51,6 @@ mv "$NOWY" "$PACK"
 mv "$NOWY.oczekiwane.json" "$DIR/pack.oczekiwane.json"
 
 python3 -I "$DIR/instancja.py" --pack "$PACK/pack.toml" --url "$(head -n1 "$DIR/adres.txt")" \
-    --unsup-dir "$DIR/unsup" --out "$DIR/docs/pobierz" >/dev/null
+    --unsup-dir "$DIR/unsup" --out "$DIR/docs/pobierz" "${IKONA[@]}" >/dev/null
 echo "poprawiony mrpack: $CZYSTY"
 echo "gotowe – teraz: $DIR/opublikuj.sh"

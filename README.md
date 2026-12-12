@@ -29,12 +29,14 @@ player changed are not overwritten without asking, and files that are not part o
 
 | file | purpose |
 |---|---|
+| `JAK-TO-DZIALA.md` | how packwiz, unsup and the build fit together (in Polish) |
 | `zbuduj.sh` | `.mrpack` → cleaned copy → `docs/` |
 | `zbuduj-z-wydania.sh` | the same, with the `.mrpack` downloaded from a release |
 | `oczysc-mrpack.py`, `pomijane.txt` | removes personal files from the `.mrpack` |
 | `mrpack2packwiz.py` | `.mrpack` → packwiz (packwiz has no `.mrpack` import) |
 | `dodaj-mod.py`, `dodatki/` | a mod from Modrinth added on top of the authors' pack |
 | `instancja.py` | Prism instance zip and zip for other launchers |
+| `ikona.png` | launcher icon (PNG, square), added to the cleaned `.mrpack` and the Prism zip |
 | `sprawdz.py` | checks: index, changes between versions, git, the live site |
 | `opublikuj.sh` | local publishing: commit, push, wait for Pages |
 | `test-lokalny.sh` | test install through unsup without Minecraft |

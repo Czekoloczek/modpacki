@@ -2,11 +2,12 @@
 """Buduje paczki startowe dla graczy z pack.toml i adresu, pod którym leży paczka.
 
     python3 -I instancja.py --pack pack/pack.toml --url https://…/pack.toml \
-        --unsup-dir unsup/ --out dist/
+        --unsup-dir unsup/ --out dist/ [--ikona ikona.png]
 
 - <out>/<katalog paczki>-prism.zip – instancja Prism Launchera: Minecraft + loader
   + komponent unsup i minecraft/unsup.ini; po imporcie i starcie unsup pobiera paczkę,
 - <out>/<katalog paczki>-inne-launchery.zip – unsup.jar + unsup.ini + instrukcja.
+- --ikona: obrazek PNG zapisany w zipie Prisma jako <katalog paczki>.png, z iconKey o tej nazwie.
 """
 import argparse
 import json
@@ -65,7 +66,12 @@ def main():
     ap.add_argument("--unsup-dir", type=Path, required=True, help="katalog z unsup.jar i diy.y2k.unsup.json")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--ram", type=int, default=6144, help="maks. pamięć w MiB w instancji Prism")
+    ap.add_argument("--ikona", type=Path, help="obrazek PNG na ikonę instancji w Prismie")
     a = ap.parse_args()
+    slug = a.pack.resolve().parent.name  # np. paczka-swiateczna – jak w adresie paczki
+    ikona = a.ikona.read_bytes() if a.ikona else None
+    if ikona is not None and not ikona.startswith(b"\x89PNG\r\n\x1a\n"):
+        raise SystemExit(f"{a.ikona} to nie plik PNG")
 
     pack = tomllib.loads(a.pack.read_text(encoding="utf-8"))
     name = pack["name"]
@@ -97,7 +103,9 @@ def main():
         "ConfigVersion=1.3",
         "InstanceType=OneSix",
         f"name={name}",
-        "iconKey=default",
+        # Prism przy imporcie szuka obok instance.cfg obrazka o nazwie z iconKey i kopiuje go do
+        # swoich ikon. Własna nazwa, bo przy „default” podmieniłby domyślną ikonę wszystkich instancji.
+        f"iconKey={slug if ikona is not None else 'default'}",
         "OverrideMemory=true",
         "MinMemAlloc=1024",
         f"MaxMemAlloc={a.ram}",
@@ -114,10 +122,11 @@ def main():
         z.writestr(zi, data)
 
     a.out.mkdir(parents=True, exist_ok=True)
-    slug = a.pack.resolve().parent.name  # np. paczka-swiateczna – jak w adresie paczki
     prism = a.out / f"{slug}-prism.zip"
     with zipfile.ZipFile(prism, "w") as z:
         add(z, "instance.cfg", instance_cfg)
+        if ikona is not None:
+            add(z, f"{slug}.png", ikona)
         add(z, "mmc-pack.json", json.dumps(mmc_pack, indent=4, ensure_ascii=False) + "\n")
         add(z, f"patches/{patch['uid']}.json", json.dumps(patch, indent=4) + "\n")
         add(z, "minecraft/unsup.ini", ini)
