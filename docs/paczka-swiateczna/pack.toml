@@ -1,11 +1,11 @@
 name = "Paczka Swiateczna"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d0caab58f6be8c39ecc44d7d40e04d69a0c96c0eccf457629c0680dedab7a741"
+hash = "0b3a5c6ebe54d53de07f171d19c7f4eb0b2fe5b8a817e7d47dbb8fe65544b9de"
 
 [versions]
 minecraft = "1.21.1"

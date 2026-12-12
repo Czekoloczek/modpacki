@@ -238,7 +238,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "5f3afcf26a181ab2adb029a1330174a399bdf2f0379168bc8175eb63fd63957e"
+hash = "83214c24916d622e5872ea2358882a72a8ec7f496383e99465b099c48aa33076"
 
 [[files]]
 file = "config/chalk-client.toml"
@@ -558,7 +558,7 @@ hash = "09d330b29443d9579ecc014f2be2fcb31075bfe1e9f9ac4e750f271128650fe6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "5b332619425ff481d0d82210d11566ec94417dad016f2189b930f4ccff6aaf29"
+hash = "bc91bd5a0f8af941d63df9400361dd1c0282073926aad324300db8fd7cf582f3"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -658,11 +658,11 @@ hash = "2f06e5f6bbc8fb60b2bcda00795c03b9d290d78f9800f3c6193c420a5d9b539c"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "7acc73530410b3189d2667bedb69ae50a15beab4e6969d11c10a0e2471cb750e"
+hash = "e8cf93a3f51bd75174a77cfbb1b924685084ffea5328688fe7dda96713179d51"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "d61dc73c8b9af7b4217019817bb19f746f84cb690eecb10909538ddc36d65482"
+hash = "f39f898dc7124063fd976fffae334e3acc77272129f7a7ab471a123e6ecb1240"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
@@ -694,7 +694,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3a7e0ed9f11a82a79a81a1872369d7829b9fd1530f03a5d62447cc92d922718e"
+hash = "ddef729ebf3fa8d033f7f8eac2f10c6b1490eb87efbccf46867413deb63a0423"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -966,7 +966,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "4a9ac8bdf5a004345582c782ded76313d05aad612c812ecb17dcdb1d061197d8"
+hash = "9f677b0b547ed174c37e99f7b735dfa9a7e09e94c1e11fd242355d58c759a08d"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2117,6 +2117,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "3cddf2b69c7e1c1eaa5b4d46c791cb994a43a42eea46a0805c84aa47bbcf4e55"
+metafile = true
+
+[[files]]
 file = "mods/krypton-foxified.pw.toml"
 hash = "b843ce75c788f0720b6e23d9021ce55d37415d72802ee60d95bd2fc5809ba96c"
 metafile = true
@@ -2568,6 +2573,11 @@ hash = "88bba18e5d5b7db2a6717ea940d51a5c209af3ac49f4a526e9944de16685b7a6"
 [[files]]
 file = "mods/variants-and-ventures.pw.toml"
 hash = "873a007b4f95c7629267f33c7635b392d658fa9e8a3fe9a75baab04ae728c5b0"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
 metafile = true
 
 [[files]]

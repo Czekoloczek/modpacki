@@ -1,0 +1,13 @@
+name = "VeinMiner"
+filename = "veinminer-neoforge-2.14.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OhduvhIc/versions/hVrwHlYt/veinminer-neoforge-2.14.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "3445f4c95441f2e56384176c93a7c0a84fcbfd1b1f0f412ef41581adcb00db1669db37790c7a9fe64f80e25b532a20cc551dc1e1c72f74b7c0e659215a341c73"
+
+[update]
+[update.modrinth]
+mod-id = "OhduvhIc"
+version = "hVrwHlYt"
