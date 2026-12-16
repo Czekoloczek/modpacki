@@ -26,6 +26,10 @@
 		[types.wood_type.meadow]
 			pine = true
 
+		[types.wood_type.minecraft]
+			pale_oak = true
+			poplar = true
+
 		[types.leaves_type.chipped]
 			apple_acacia = true
 			cherry_acacia = true
@@ -144,6 +148,12 @@
 			pine = true
 			yellow_pine = true
 			alpine_birch = true
+
+		[types.leaves_type.minecraft]
+			pale_oak = true
+			red_poplar = true
+			orange_poplar = true
+			yellow_poplar = true
 
 		[entries.wood_type.chipped]
 			fine_planks = true
@@ -310,6 +320,9 @@
 			lattice_fence_gate = true
 			bath = true
 			kitchen_storage_cabinet = true
+
+		[entries.wood_type.vanillabackport]
+			shelf = true
 
 		[entries.leaves_type.chipped]
 			frosted_leaves = true

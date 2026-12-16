@@ -23,15 +23,6 @@
 			bloodshroom = true
 			enderbark = true
 
-		[types.wood_type.atmospheric]
-			rosewood = true
-			morado = true
-			yucca = true
-			aspen = true
-			laurel = true
-			kousa = true
-			grimwood = true
-
 		[types.wood_type.meadow]
 			pine = true
 
@@ -148,19 +139,6 @@
 			earth_slime = true
 			sky_slime = true
 			ender_slime = true
-
-		[types.leaves_type.atmospheric]
-			rosewood = true
-			morado = true
-			flowering_morado = true
-			yucca = true
-			aspen = true
-			green_aspen = true
-			laurel = true
-			dry_laurel = true
-			kousa = true
-			currant = true
-			grimwood = true
 
 		[types.leaves_type.meadow]
 			pine = true

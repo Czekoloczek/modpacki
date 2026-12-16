@@ -1,0 +1,13 @@
+name = "The Beyond"
+filename = "the_beyond-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QFR0NFEH/versions/95uJ5nid/the_beyond-1.0.2.jar"
+hash-format = "sha512"
+hash = "ef56ad8a96322b142e34d7cd344c440acb7f136c83882489f9339438ccc108b642c7cf521bc07afb034f8145cc052c7336c49f3f81d7331ecad1a85b573a935e"
+
+[update]
+[update.modrinth]
+mod-id = "QFR0NFEH"
+version = "95uJ5nid"
