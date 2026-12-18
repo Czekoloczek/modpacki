@@ -1,6 +1,6 @@
 name = "Just Zoom"
 filename = "justzoom_neoforge_3.1.0_MC_1.21.1.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/iAiqcykM/versions/Ha3713r0/justzoom_neoforge_3.1.0_MC_1.21.1.jar"

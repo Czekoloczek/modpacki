@@ -1,0 +1,13 @@
+name = "MilkyWayLib"
+filename = "milkywaylib-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3xkG1Dfb/versions/YLmlGXWX/milkywaylib-1.1.0.jar"
+hash-format = "sha512"
+hash = "e9aa630d24908221d9834734fca555d8b871f4941f0d4bc96b569c122f1e310f2c52aa8ef9b3485479415f778931c9ff454f9afbba648bcd3e0e1448be81ec74"
+
+[update]
+[update.modrinth]
+mod-id = "3xkG1Dfb"
+version = "YLmlGXWX"

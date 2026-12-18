@@ -1,6 +1,6 @@
 name = "Entity Culling"
 filename = "entityculling-neoforge-1.12.2-mc1.21.1.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"

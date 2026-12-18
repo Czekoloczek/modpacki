@@ -26,7 +26,7 @@
   },
   "version": "1.0.1",
   "main": {
-    "modEnabled": true,
+    "modEnabled": false,
     "debugLogEnabled": false,
     "patCombination": {
       "attributeKey": {

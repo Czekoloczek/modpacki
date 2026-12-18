@@ -1,0 +1,12 @@
+#Extractrooms configuration.
+#Changes to this file require a server /reload or full restart to take effect.
+#In-game config screen changes are applied immediately via the Save button.
+[entities]
+	#Follow range in blocks for Gaping entity.
+	# Default: 36.0
+	# Range: 4.0 ~ 256.0
+	gapingFollowRange = 36.0
+	#Follow range in blocks for Gaping Hatchling entity.
+	# Default: 24.0
+	# Range: 4.0 ~ 256.0
+	gapingHatchlingFollowRange = 24.0

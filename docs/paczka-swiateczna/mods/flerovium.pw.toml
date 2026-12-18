@@ -1,6 +1,6 @@
 name = "Flerovium"
 filename = "flerovium-neoforge-1.21.1-1.1.2-all.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/4Rh1Mobu/versions/oU1q3eIj/flerovium-neoforge-1.21.1-1.1.2-all.jar"

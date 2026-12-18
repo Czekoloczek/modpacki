@@ -1,0 +1,13 @@
+name = "EXTRACTROOMS"
+filename = "extractrooms-2.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1DBmt9a2/versions/fbeblXQW/extractrooms-2.3.0.jar"
+hash-format = "sha512"
+hash = "df549294c2ba9cb37de3e39ab6b8e3f58a87a0e609593a85c78c461807f980f1636e3e15f3a7f0fa8577ee8021a880d217fad0a426cc11e07110d1860537d50f"
+
+[update]
+[update.modrinth]
+mod-id = "1DBmt9a2"
+version = "fbeblXQW"

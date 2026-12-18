@@ -1,12 +1,11 @@
-name = "Paczka Swiateczna"
-version = "1.0.3"
-description = "1.0.3"
+name = "paczka-swiateczna-prism"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "340e09b6d28e2c3e84db35d552505495e3d66b789ca913017611c154231aa639"
+hash = "1ef6a35634b736cebc6556eb3450fe36f576c7cada68b6594751b2f6204da480"
 
 [versions]
 minecraft = "1.21.1"

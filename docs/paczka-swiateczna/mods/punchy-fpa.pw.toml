@@ -1,6 +1,6 @@
 name = "Punchy!"
 filename = "punchy-3.2b-neoforge-1.21.1.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/8aoMKplv/versions/aVZEe0j8/punchy-3.2b-neoforge-1.21.1.jar"

@@ -1,6 +1,6 @@
 name = "Shuffle"
 filename = "shuffle-neoforge-21.1.0.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/WUvGZLgB/versions/c2CBLjgR/shuffle-neoforge-21.1.0.jar"

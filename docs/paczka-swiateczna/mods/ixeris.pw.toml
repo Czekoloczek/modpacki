@@ -1,6 +1,6 @@
 name = "Ixeris"
 filename = "Ixeris-4.6.11-1.21.1-neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/SMNtHcH8/Ixeris-4.6.11%2B1.21.1-neoforge.jar"
